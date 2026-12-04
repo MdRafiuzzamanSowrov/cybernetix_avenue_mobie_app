@@ -10,8 +10,6 @@ npx expo start -c
 ```
 Open with Expo Go (scan the QR). Press `w` only if you want the browser.
 
-## Admin login
-`admin@cybernetix.local` / `admin123` (change it in Me > Change password).
 
 ## Admin panel sections
 Site content (Home/About/Academy/Contact text), Services, Process steps, Industries, Clients, Partners, Gallery, Pricing plans, Tools, Team, Blog posts, Courses, Instructors, CTF challenges (flag stored hashed), Achievements, Certificates, Consultation requests, Users & roles, Flag submissions.
